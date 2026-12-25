@@ -1,3 +1,4 @@
+import { LatestArticlesSection } from '@/components/seo/crawl-links'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowRight, Bookmark, Building2, Compass, FileText, Globe2, Image as ImageIcon, LayoutGrid, MapPin, ShieldCheck, Tag, User } from 'lucide-react'
@@ -332,7 +333,7 @@ function EditorialHome({ primaryTask, articlePosts, supportTasks }: { primaryTas
                   <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#D12052]">{lead.tags?.[0] ?? 'Cover story'}</p>
                   <h2 className="mt-3 text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">{lead.title}</h2>
                   <p className={`mt-4 text-sm leading-7 sm:text-[15px] ${tone.muted}`}>{lead.summary || siteContent.hero.featureCardDescription}</p>
-                  <Link href={`/articles/${lead.slug}`} className={`mt-7 inline-flex w-fit items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold ${tone.action}`}>
+                  <Link href={`/article/${lead.slug}`} className={`mt-7 inline-flex w-fit items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold ${tone.action}`}>
                     Open story
                     <ArrowRight className="h-4 w-4" />
                   </Link>
@@ -361,7 +362,7 @@ function EditorialHome({ primaryTask, articlePosts, supportTasks }: { primaryTas
               <p className="text-xs font-semibold uppercase tracking-[0.26em] text-slate-500">From the newsroom</p>
               <h2 className="mt-2 text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">Article samples</h2>
             </div>
-            <Link href="/articles" className="text-sm font-semibold text-[#03AED2] hover:text-[#D12052]">
+            <Link href="/article" className="text-sm font-semibold text-[#03AED2] hover:text-[#D12052]">
               Browse the library
             </Link>
           </div>
@@ -583,6 +584,7 @@ export default async function HomePage() {
       {productKind === 'curation' ? (
         <CurationHome primaryTask={primaryTask} bookmarkPosts={bookmarkPosts} profilePosts={profilePosts} articlePosts={articlePosts} />
       ) : null}
+      <LatestArticlesSection />
       <Footer />
     </div>
   )

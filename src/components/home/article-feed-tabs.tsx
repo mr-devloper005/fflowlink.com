@@ -82,7 +82,7 @@ export function ArticleFeedTabs({ posts }: { posts: SitePost[] }) {
           active.map((post) => (
             <Link
               key={`${tab}-${post.id}`}
-              href={`/articles/${post.slug}`}
+              href={`/article/${post.slug}`}
               className="group flex flex-col gap-4 rounded-2xl border border-transparent p-3 transition hover:border-cyan-500/15 hover:bg-white/80 sm:flex-row sm:items-stretch sm:gap-6 sm:p-4"
             >
               <div className="min-w-0 flex-1 space-y-2">
