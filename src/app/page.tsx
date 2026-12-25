@@ -283,7 +283,16 @@ function EditorialHome({ primaryTask, articlePosts, supportTasks }: { primaryTas
       ? articlePosts[0]
       : editorialHomeArticleToSitePost(SITE_EDITORIAL_HOME.cover as EditorialHomeArticle, 'editorial-cover')
 
-  const shortReads = SITE_EDITORIAL_HOME.shortReads as readonly EditorialHomeArticle[]
+  // Short reads used to be hard-coded sample links (/articles/line-edits-that-save-a-draft ...)
+  // that 404. Use real posts when the API has them, linking straight to /article/<slug>.
+  const apiShortReads: EditorialHomeArticle[] = articlePosts.slice(1, 5).map((post) => ({
+    href: `/article/${post.slug}`,
+    title: post.title,
+    summary: String(post.metaDescription || post.summary || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(),
+  }))
+  const shortReads = preferApi && apiShortReads.length
+    ? apiShortReads
+    : (SITE_EDITORIAL_HOME.shortReads as readonly EditorialHomeArticle[])
 
   const feedPosts: SitePost[] =
     preferApi && articlePosts.length > 0
