@@ -31,7 +31,7 @@ export const SITE_EDITORIAL_HOME = {
   preferApiPostsWhenAvailable: true,
 
   cover: {
-    href: '/articles/fflowlink-editorial-charter',
+    href: '/article/fflowlink-editorial-charter',
     title: 'The Fflowlink editorial charter',
     summary:
       'What we cover, how we check facts, and how we keep every story readable on phones, desks, and late-night scrolls alike.',
@@ -43,7 +43,7 @@ export const SITE_EDITORIAL_HOME = {
 
   shortReads: [
     {
-      href: '/articles/line-edits-that-save-a-draft',
+      href: '/article/line-edits-that-save-a-draft',
       title: 'Line edits that save a draft',
       summary: 'Twelve small fixes—from lead clarity to verb choice—that turn a rough file into something you can ship.',
       author: 'Anaya Ruiz',
@@ -51,7 +51,7 @@ export const SITE_EDITORIAL_HOME = {
       tag: 'Notebook',
     },
     {
-      href: '/articles/reporting-without-the-noise',
+      href: '/article/reporting-without-the-noise',
       title: 'Reporting without the noise',
       summary: 'How we trim side facts, keep quotes honest, and still leave room for human voice.',
       author: 'Jordan Malik',
@@ -59,7 +59,7 @@ export const SITE_EDITORIAL_HOME = {
       tag: 'Notebook',
     },
     {
-      href: '/articles/publishing-checklist-2026',
+      href: '/article/publishing-checklist-2026',
       title: 'Our 2026 publishing checklist',
       summary: 'Accessibility, image rights, headline tests, and the last pass before we hit publish.',
       author: 'Fflowlink desk',
@@ -67,7 +67,7 @@ export const SITE_EDITORIAL_HOME = {
       tag: 'Notebook',
     },
     {
-      href: '/articles/readers-ask-frequency-over-flash',
+      href: '/article/readers-ask-frequency-over-flash',
       title: 'Readers ask for frequency over flash',
       summary: 'What inbox replies taught us about cadence, depth, and when to pause the schedule.',
       author: 'Mira Chen',
@@ -79,7 +79,7 @@ export const SITE_EDITORIAL_HOME = {
   /** Shown in Featured / Trending / Recent when the feed API returns zero posts */
   feedFallback: [
     {
-      href: '/articles/fflowlink-editorial-charter',
+      href: '/article/fflowlink-editorial-charter',
       title: 'The Fflowlink editorial charter',
       summary:
         'What we cover, how we check facts, and how we keep every story readable on phones, desks, and late-night scrolls alike.',
@@ -88,28 +88,28 @@ export const SITE_EDITORIAL_HOME = {
       tag: 'Feature',
     },
     {
-      href: '/articles/line-edits-that-save-a-draft',
+      href: '/article/line-edits-that-save-a-draft',
       title: 'Line edits that save a draft',
       summary: 'Twelve small fixes that turn a rough file into something you can ship.',
       author: 'Anaya Ruiz',
       publishedAt: '2026-03-22',
     },
     {
-      href: '/articles/reporting-without-the-noise',
+      href: '/article/reporting-without-the-noise',
       title: 'Reporting without the noise',
       summary: 'Trimming side facts while keeping quotes honest and voice intact.',
       author: 'Jordan Malik',
       publishedAt: '2026-03-25',
     },
     {
-      href: '/articles/publishing-checklist-2026',
+      href: '/article/publishing-checklist-2026',
       title: 'Our 2026 publishing checklist',
       summary: 'Accessibility, rights, headline tests, and the last pass before publish.',
       author: 'Fflowlink desk',
       publishedAt: '2026-04-02',
     },
     {
-      href: '/articles/readers-ask-frequency-over-flash',
+      href: '/article/readers-ask-frequency-over-flash',
       title: 'Readers ask for frequency over flash',
       summary: 'Cadence, depth, and when to pause the schedule—straight from reader mail.',
       author: 'Mira Chen',
